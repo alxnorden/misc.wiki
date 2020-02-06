@@ -2,6 +2,7 @@ Quick path SCRUM start
 
 1) Read the Agile Manifesto https://agilemanifesto.org/ 
 2) Read the Scrum Guide https://www.scrumguides.org/
+
 (for Your phone, download PDF or get an .epub file from this directory )
 
 3) Review the learnings paths at Scrum.org 
